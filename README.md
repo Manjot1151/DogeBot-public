@@ -34,9 +34,9 @@ Keep `auth.json` private and do not commit credentials to the repository.
 
 ## Usage
 
-Use `-help` to view the available commands.
+Use `!help` to view the available commands.
 
-Use `-help <command>` to view command-specific instructions.
+Use `!help <command>` to view command-specific instructions.
 
 ## Credits
 
